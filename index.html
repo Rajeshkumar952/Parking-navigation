@@ -1,138 +1,27 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Official Parking Navigation</title>
-<style>
-*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f5f7;color:#171717}
-.wrap{max-width:760px;margin:auto;padding:22px 14px 48px}
-.hero{background:#111;color:#fff;border-radius:18px;padding:24px 20px;margin-bottom:16px}
-.hero h1{font-size:26px;margin:0 0 6px} .hero p{margin:0;line-height:1.5;color:#ddd}
-.notice{background:#fff3cd;border:1px solid #ffe69c;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px;line-height:1.45}
-.card{background:#fff;border-radius:16px;margin:12px 0;box-shadow:0 2px 12px rgba(0,0,0,.07);overflow:hidden}
-.parking-btn{width:100%;border:0;background:#fff;padding:18px;display:flex;gap:12px;align-items:center;text-align:left;font-size:16px;cursor:pointer}
-.parking-btn small{display:block;margin-top:4px;color:#666;font-weight:normal} .icon{font-size:27px} .chev{margin-left:auto;font-size:22px}
-.routes{display:none;border-top:1px solid #eee;padding:14px} .routes.open{display:block}
-.choose{margin:0 0 10px;color:#555;font-size:14px}
-.route{display:block;text-decoration:none;color:#111;border:1px solid #e6e6e6;border-radius:12px;padding:13px;margin:9px 0;background:#fafafa}
-.rid{display:inline-block;font-size:12px;font-weight:bold;background:#e9ecef;padding:3px 6px;border-radius:6px;margin-right:6px}
-.rname{font-weight:bold} .go{display:block;margin-top:7px;color:#333;font-size:13px}
-.footer{font-size:12px;color:#666;line-height:1.5;margin-top:18px}
-</style>
-<script>
-function toggle(id){
-  document.getElementById(id).classList.toggle('open');
-}
-</script>
-</head>
-<body>
-<div class="wrap">
-  <div class="hero">
-    <h1>🏃 Official Parking Navigation</h1>
-    <p>Scan once. Select your parking. Select your approach. Follow only the organizer-approved route.</p>
-  </div>
-  <div class="notice"><b>Race-day traffic advisory:</b> Some normal roads may be restricted or closed for the race. Do not navigate only to the parking pin. Open the approved approach route below and follow event/traffic-police instructions on ground.</div>
-  
-      <section class="card">
-        <button class="parking-btn" onclick="toggle('P1')">
-          <span class="icon">🚗</span>
-          <span><b>P1 — Bangobasi Ground</b><small>9 organizer-approved approach routes</small></span>
-          <span class="chev">⌄</span>
-        </button>
-        <div id="P1" class="routes">
-          <p class="choose">Choose the approach that matches the side you are coming from:</p>
-          <a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.545444,88.331674|22.546136,88.333257|22.548405,88.336784|22.550716,88.340631|22.553471,88.343779|22.556133,88.344746|22.559867,88.346105">
-              <span class="rid">P1-R01</span>
-              <span class="rname">(Road) Coming from south</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.543538,88.329653|22.545622,88.332445|22.547404,88.335228|22.550400,88.340112|22.552620,88.343323|22.555679,88.344493|22.558534,88.345585">
-              <span class="rid">P1-R02</span>
-              <span class="rname">Alipore Zoo Road</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.540553,88.339590|22.541502,88.340164|22.544923,88.340673|22.548193,88.340624|22.551676,88.342077|22.555433,88.344281|22.559598,88.346008">
-              <span class="rid">P1-R03</span>
-              <span class="rname">While Coming maa flyover</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.545434,88.347829|22.548986,88.348571|22.552962,88.349440|22.555896,88.350112|22.559618,88.348639|22.563193,88.347203|22.564328,88.345424">
-              <span class="rid">P1-R04</span>
-              <span class="rname">While using Exide More rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.541543,88.347623|22.541551,88.347266|22.542106,88.347347|22.542252,88.347362">
-              <span class="rid">P1-R05</span>
-              <span class="rname">Minto Park rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.563716,88.350285|22.564360,88.347885|22.563811,88.347020|22.564198,88.346479|22.564359,88.345640|22.564013,88.344831|22.563817,88.344870">
-              <span class="rid">P1-R06</span>
-              <span class="rname">Rasmoi Avenue</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.565523,88.350948|22.566296,88.348561|22.564918,88.348096|22.563884,88.347425|22.564215,88.346572|22.564373,88.345553|22.564073,88.344869">
-              <span class="rid">P1-R07</span>
-              <span class="rname">Writers building, Chandani chowk , bara bazar rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.565908,88.352121|22.565370,88.351799">
-              <span class="rid">P1-R08</span>
-              <span class="rname">From The Chandani chowk rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.563706,88.346103&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.567052,88.352206|22.566380,88.351991|22.565868,88.351837">
-              <span class="rid">P1-R09</span>
-              <span class="rname">Bara bazar rd</span>
-              <span class="go">Open approved route →</span>
-            </a>
-        </div>
-      </section>
-    
-      <section class="card">
-        <button class="parking-btn" onclick="toggle('P2')">
-          <span class="icon">🚗</span>
-          <span><b>P2 — Strand Road &amp; High Court</b><small>4 organizer-approved approach routes</small></span>
-          <span class="chev">⌄</span>
-        </button>
-        <div id="P2" class="routes">
-          <p class="choose">Choose the approach that matches the side you are coming from:</p>
-          <a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.570394,88.343293&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.560442,88.333916|22.561420,88.335341|22.562744,88.337302|22.563819,88.338495|22.565008,88.339615|22.566381,88.340591|22.568331,88.341649">
-              <span class="rid">P2-R01</span>
-              <span class="rname">princep ghar, stand rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.570188,88.345322&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.568521,88.355317|22.569251,88.353939|22.569691,88.352430|22.570291,88.350065|22.571086,88.347697">
-              <span class="rid">P2-R02</span>
-              <span class="rname">Mullic bazar, Chandani, Currency building rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.570188,88.345322&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.572554,88.350730|22.570445,88.349998">
-              <span class="rid">P2-R03</span>
-              <span class="rname">Tea board, Bara bazar rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.570394,88.343293&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.578474,88.347922|22.575535,88.346689|22.573967,88.345836|22.572027,88.344503">
-              <span class="rid">P2-R04</span>
-              <span class="rname">Howrah, North kolkata</span>
-              <span class="go">Open approved route →</span>
-            </a>
-        </div>
-      </section>
-    
-      <section class="card">
-        <button class="parking-btn" onclick="toggle('P3')">
-          <span class="icon">🏍️</span>
-          <span><b>P3 — Bike Parking Zone 3</b><small>2 organizer-approved approach routes</small></span>
-          <span class="chev">⌄</span>
-        </button>
-        <div id="P3" class="routes">
-          <p class="choose">Choose the approach that matches the side you are coming from:</p>
-          <a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.565812,88.342525&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.565876,88.340305|22.567013,88.340924|22.567258,88.341124|22.567097,88.341479|22.566431,88.342751">
-              <span class="rid">P3-R01</span>
-              <span class="rname">princep ghaar and stand rd</span>
-              <span class="go">Open approved route →</span>
-            </a><a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.565812,88.342525&amp;travelmode=driving&amp;dir_action=navigate&amp;waypoints=22.567979,88.341495|22.567332,88.341167|22.567099,88.341570|22.566539,88.342637|22.566430,88.342826">
-              <span class="rid">P3-R02</span>
-              <span class="rname">Howrah, North Kolkata</span>
-              <span class="go">Open approved route →</span>
-            </a>
-        </div>
-      </section>
-    
-  <div class="footer">
-    Route corridors are generated from the organizer-provided KML files. Google Maps may still adjust small road segments due to live conditions; on-ground traffic-police and organizer directions take priority.
-  </div>
-</div>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087e98"><title>CSC Run For Fitness | Parking Navigation</title><style>
+:root{--pink:#e62d67;--teal:#087e98;--navy:#132b42;--bg:#f4f8fb;--muted:#667085}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#172033}.wrap{max-width:780px;margin:auto;padding:12px 13px 40px}.hero{background:linear-gradient(135deg,#087e98,#174766);color:#fff;border-radius:22px;padding:23px 19px;box-shadow:0 10px 28px #112d412e}.brand{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font-size:27px;line-height:1.1;margin:8px 0 7px}.hero p{margin:0;color:#eaf8fb;line-height:1.45}.eventline{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.pill{background:#fff;color:var(--navy);border-radius:999px;padding:7px 10px;font-size:12px;font-weight:800}.pill.date{background:var(--pink);color:#fff}.notice{background:#fff8dc;border:1px solid #efd36e;border-radius:15px;padding:14px;margin:14px 0;line-height:1.45;font-size:14px}.notice b{display:block;margin-bottom:4px;color:#8a5700}.section-title{margin:22px 2px 6px;font-size:19px;color:var(--navy)}.section-sub{margin:0 2px 12px;color:var(--muted);font-size:14px;line-height:1.45}.direction-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.direction{border:1px solid #dce5ea;background:#fff;border-radius:14px;padding:14px 11px;font-weight:800;text-align:left;cursor:pointer;color:var(--navy)}.direction small{display:block;font-weight:400;color:var(--muted);margin-top:4px;line-height:1.3}.card{background:#fff;border-radius:18px;margin:12px 0;box-shadow:0 3px 15px #10182812;overflow:hidden;border:1px solid #edf1f4}.parking-btn{width:100%;border:0;background:#fff;padding:18px;display:flex;gap:12px;align-items:center;text-align:left;font-size:16px;cursor:pointer;color:#172033}.parking-btn small{display:block;margin-top:5px;color:var(--muted);font-weight:normal;line-height:1.35}.icon{font-size:29px}.chev{margin-left:auto;font-size:21px;color:var(--teal)}.routes{display:none;border-top:1px solid #edf1f4;padding:14px}.routes.open{display:block}.choose{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.45}.route{display:block;text-decoration:none;color:#172033;border:1px solid #e1e7eb;border-radius:13px;padding:14px;margin:9px 0;background:#fafcfd}.rid{display:inline-block;font-size:11px;font-weight:800;background:#e7f3f6;color:#075f72;padding:4px 7px;border-radius:7px;margin-right:6px}.rname{font-weight:750}.go{display:block;margin-top:8px;color:var(--pink);font-weight:800;font-size:13px}.help{background:var(--navy);color:#fff;border-radius:18px;padding:18px;margin-top:20px}.help h3{margin:0 0 5px}.help p{margin:0 0 12px;color:#dce6ed;font-size:14px}.call{display:block;text-align:center;text-decoration:none;background:var(--pink);color:#fff;border-radius:12px;padding:13px;font-weight:900}.quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.quicklinks a{text-decoration:none;text-align:center;background:#fff;border:1px solid #dce5ea;border-radius:12px;padding:11px;color:var(--navy);font-size:13px;font-weight:800}.footer{text-align:center;font-size:11px;color:#6b7280;line-height:1.55;margin-top:18px;padding:0 8px}@media(max-width:430px){.hero h1{font-size:24px}.direction{font-size:14px;padding:12px 9px}}
+</style><script>function toggle(id){document.getElementById(id).classList.toggle('open')}function showParking(id){document.querySelectorAll('.routes').forEach(x=>x.classList.remove('open'));let r=document.getElementById(id);r.classList.add('open');r.closest('.card').scrollIntoView({behavior:'smooth',block:'center'})}</script></head><body><div class="wrap">
+<header class="hero"><div class="brand">CSC Run For Fitness • Mini Marathon 2026</div><h1>🏃 Official Race-Day<br>Parking Navigation</h1><p>Choose where you are coming from, select the organizer-approved approach and navigate safely to your parking.</p><div class="eventline"><span class="pill date">06 DEC 2026</span><span class="pill">📍 Calcutta Swimming Club</span><span class="pill">3 • 6 • 9 Miles</span></div></header>
+<div class="notice"><b>⚠️ Race-Day Traffic Advisory</b>Strand Road, Riverside and roads around the race corridor may be restricted during race operations. Do not navigate only to a parking pin. Use an approved approach below and follow Traffic Police / event marshal instructions on ground.</div>
+<h2 class="section-title">Where are you coming from?</h2><p class="section-sub">Tap your approach side to jump to the most relevant approved parking routes.</p><div class="direction-grid"><button class="direction" onclick="showParking('P1')">⬇️ South Kolkata<small>Alipore • Zoo • South side</small></button><button class="direction" onclick="showParking('P1')">➡️ Central / East<small>Exide • Minto Park • Maa Flyover</small></button><button class="direction" onclick="showParking('P2')">⬆️ North Kolkata<small>Burrabazar • Tea Board • Chandni</small></button><button class="direction" onclick="showParking('P2')">🌉 Howrah Side<small>Howrah • North-west approach</small></button></div>
+<h2 class="section-title">Runner Parking</h2><p class="section-sub">Select your vehicle parking and choose the approach road that matches where you are coming from.</p>
+<section class="card"><button class="parking-btn" onclick="toggle('P1')"><span class="icon">🚗</span><span><b>P1 — Bangobasi Ground</b><small>Runner car parking • 9 approved approaches</small></span><span class="chev">⌄</span></button><div id="P1" class="routes"><p class="choose"><b>Choose your approach:</b> Stay on the organizer-approved corridor and follow on-ground instructions.</p>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.545444,88.331674|22.546136,88.333257|22.548405,88.336784|22.550716,88.340631|22.553471,88.343779|22.556133,88.344746|22.559867,88.346105"><span class="rid">P1-R01</span><span class="rname">Coming from South Kolkata</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.543538,88.329653|22.545622,88.332445|22.547404,88.335228|22.550400,88.340112|22.552620,88.343323|22.555679,88.344493|22.558534,88.345585"><span class="rid">P1-R02</span><span class="rname">Alipore Zoo Road</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.540553,88.339590|22.541502,88.340164|22.544923,88.340673|22.548193,88.340624|22.551676,88.342077|22.555433,88.344281|22.559598,88.346008"><span class="rid">P1-R03</span><span class="rname">Maa Flyover Approach</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.545434,88.347829|22.548986,88.348571|22.552962,88.349440|22.555896,88.350112|22.559618,88.348639|22.563193,88.347203|22.564328,88.345424"><span class="rid">P1-R04</span><span class="rname">Exide More Approach</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.541543,88.347623|22.541551,88.347266|22.542106,88.347347|22.542252,88.347362"><span class="rid">P1-R05</span><span class="rname">Minto Park Road</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.563716,88.350285|22.564360,88.347885|22.563811,88.347020|22.564198,88.346479|22.564359,88.345640|22.564013,88.344831|22.563817,88.344870"><span class="rid">P1-R06</span><span class="rname">Rasmoi Avenue</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.565523,88.350948|22.566296,88.348561|22.564918,88.348096|22.563884,88.347425|22.564215,88.346572|22.564373,88.345553|22.564073,88.344869"><span class="rid">P1-R07</span><span class="rname">Writers' Building • Chandni • Burrabazar</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.565908,88.352121|22.565370,88.351799"><span class="rid">P1-R08</span><span class="rname">Chandni Chowk Approach</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.563706,88.346103&travelmode=driving&dir_action=navigate&waypoints=22.567052,88.352206|22.566380,88.351991|22.565868,88.351837"><span class="rid">P1-R09</span><span class="rname">Burrabazar Approach</span><span class="go">START APPROVED NAVIGATION →</span></a></div></section>
+<section class="card"><button class="parking-btn" onclick="toggle('P2')"><span class="icon">🚗</span><span><b>P2 — High Court / Strand Road</b><small>Car parking • 4 approved approaches</small></span><span class="chev">⌄</span></button><div id="P2" class="routes"><p class="choose">Race-course restrictions take priority over normal Google Maps routing.</p>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.570394,88.343293&travelmode=driving&dir_action=navigate&waypoints=22.560442,88.333916|22.561420,88.335341|22.562744,88.337302|22.563819,88.338495|22.565008,88.339615|22.566381,88.340591|22.568331,88.341649"><span class="rid">P2-R01</span><span class="rname">Princep Ghat / Strand Road Approach</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.570188,88.345322&travelmode=driving&dir_action=navigate&waypoints=22.568521,88.355317|22.569251,88.353939|22.569691,88.352430|22.570291,88.350065|22.571086,88.347697"><span class="rid">P2-R02</span><span class="rname">Mullick Bazar • Chandni • Currency Building</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.570188,88.345322&travelmode=driving&dir_action=navigate&waypoints=22.572554,88.350730|22.570445,88.349998"><span class="rid">P2-R03</span><span class="rname">Tea Board / Burrabazar Approach</span><span class="go">START APPROVED NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.570394,88.343293&travelmode=driving&dir_action=navigate&waypoints=22.578474,88.347922|22.575535,88.346689|22.573967,88.345836|22.572027,88.344503"><span class="rid">P2-R04</span><span class="rname">Howrah / North Kolkata</span><span class="go">START APPROVED NAVIGATION →</span></a></div></section>
+<section class="card"><button class="parking-btn" onclick="toggle('P3')"><span class="icon">🏍️</span><span><b>P3 — Eden Gardens Gate 12</b><small>Runner bike parking • 2 approved approaches</small></span><span class="chev">⌄</span></button><div id="P3" class="routes"><p class="choose">Bike riders: use the approved entry route and follow marshal directions near Eden Gardens.</p>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.565812,88.342525&travelmode=driving&dir_action=navigate&waypoints=22.565876,88.340305|22.567013,88.340924|22.567258,88.341124|22.567097,88.341479|22.566431,88.342751"><span class="rid">P3-R01</span><span class="rname">Princep Ghat / Strand Road Side</span><span class="go">START BIKE NAVIGATION →</span></a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&destination=22.565812,88.342525&travelmode=driving&dir_action=navigate&waypoints=22.567979,88.341495|22.567332,88.341167|22.567099,88.341570|22.566539,88.342637|22.566430,88.342826"><span class="rid">P3-R02</span><span class="rname">Howrah / North Kolkata Side</span><span class="go">START BIKE NAVIGATION →</span></a></div></section>
+<div class="help"><h3>☎️ Need Parking Help?</h3><p>If you cannot identify the correct approach or face a road restriction, contact the race-day parking helpline.</p><a class="call" href="tel:+917595967200">CALL 7595967200</a></div><div class="quicklinks"><a href="https://www.cscrun.in/">🌐 CSC Website</a><a href="https://www.instagram.com/csc.run">📸 Instagram</a></div><div class="footer"><b>Important:</b> Organizer-approved route corridors are based on the supplied parking and race-route plans. Google Maps can still adjust road segments due to live conditions. Traffic Police and organizer directions always take priority.<br><br>© 2026 Vyaksha International Pvt. Ltd. • All Rights Reserved</div></div></body></html>
